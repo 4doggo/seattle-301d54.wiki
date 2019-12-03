@@ -24,7 +24,7 @@ Media queries: extension to media types that are common
 Fun fact:
 In the UK theres more mobile phones circulating than ppl...
 
-###FLOAT
+# FLOAT
 - It is a CSS positioning property
 - Floated elements remain a part of the flow of the web page / Absolute positioning removes elements from the flow
 - Useful to use when building weblayouts ex: when the image changes size the text in the box will reflow to accommodate
