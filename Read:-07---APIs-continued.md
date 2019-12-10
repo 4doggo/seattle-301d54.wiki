@@ -6,3 +6,4 @@
 - URLs actually tell where to look 
 - HTTP GET is used to retrieve information 
 - HTTP is a protocol that is the basics of accessing the web 
+- Ruby on Rails: is a RESTful webframework 
