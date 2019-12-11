@@ -17,3 +17,5 @@ _	Used anywhere in a string to match a single character (only with LIKE or NOT L
 (matches "AND", but not "AN")
 IN (…)	String exists in a list	col_name IN ("A", "B", "C")
 NOT IN (…)	String does not exist in a list	col_name NOT IN ("D", "E", "F")`
+- Database normalization: it minimizes duplicate data in any single table and allows for data in the database to grow independently of each other 
+- JOIN clause in a query, we can combine row data across two separate tables using this unique key.
